@@ -8,13 +8,14 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+PUF using mux-chains that race against each other
 
 ## How to test
-
-Explain how to use your project
+1. Set SW8 LOW
+2. Set SW1 to 7 to some random input
+3. Set SW7 HIGH
+4. Under MANUAL clock control, toggle clock a couple of times (at least 2)
+5. Observe if 7-seg gives 0 or 1
 
 ## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+N/A
